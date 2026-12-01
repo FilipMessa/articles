@@ -54,7 +54,7 @@ I liked how he arrived at this solution. He compared the savings claimed by the 
 
 His results left me with a pretty practical question. For which tasks is it worth waiting longer if I pay less to get them done?
 
-Through Slido, I also asked Juraj about [*Code Mode*](https://code.claude.com/docs/en/code-mode). It’s an experimental feature in Claude Code that you have to switch on. In this mode, Claude can write a short piece of JavaScript that calls several tools in one step. It can, for example, search a repository, filter the findings and bring back into its context only the lines it needs. Intermediate results like these are exactly where tokens can be saved.
+Through Slido, I also asked Juraj about *Code Mode*. It’s an experimental feature in Claude Code that you have to switch on. In this mode, Claude can write a short piece of JavaScript that calls several tools in one step. It can, for example, search a repository, filter the findings and bring back into its context only the lines it needs. Intermediate results like these are exactly where tokens can be saved.
 
 Juraj sees potential in it for programming. For tasks outside code, he thinks this mode could be counterproductive. I knew about Code Mode before the conference, but it was his answer that made me want to try it. I’m now testing it on my own tasks.
 
@@ -70,7 +70,7 @@ Ondrej also showed a code review that got two stars out of five. Lili raised a p
 
 ### What was yesterday’s gross margin?
 
-According to Ondrej’s [conference profile](https://www.codecon.sk/zilina/), Muziker operates in 50 countries and runs 45 domains. They used to have to write long SQL queries by hand to answer questions about sales. Today they can ask an agent that reaches the data in ClickHouse through MCP.
+According to Ondrej’s conference profile, Muziker operates in 50 countries and runs 45 domains. They used to have to write long SQL queries by hand to answer questions about sales. Today they can ask an agent that reaches the data in ClickHouse through MCP.
 
 Ondrej showed this on a seemingly simple question about yesterday’s gross margin. The sales table alone had four columns with the word `margin` in their name. If the agent picks the wrong one, the query returns a number without any error. It just calculates a different margin from the one the person asked about.
 

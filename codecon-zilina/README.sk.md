@@ -54,7 +54,7 @@ Páčilo sa mi, ako sa k tomuto riešeniu dopracoval. Porovnal úspory, ktoré u
 
 Pri jeho výsledkoch mi napadla celkom praktická otázka. Pri ktorej úlohe mi stojí za to čakať dlhšie, ak za jej dokončenie zaplatím menej?
 
-Cez Slido som sa Juraja opýtal aj na [*Code Mode*](https://code.claude.com/docs/en/code-mode). Je to experimentálna funkcia v Claude Code, ktorú si treba zapnúť. Claude v tomto režime dokáže napísať krátky JavaScript, ktorý zavolá viacero nástrojov v jednom kroku. Môže napríklad prehľadať repozitár, vyfiltrovať nálezy a do kontextu si vrátiť len tie riadky, ktoré potrebuje. Práve na takýchto medzivýsledkoch sa dajú ušetriť tokeny.
+Cez Slido som sa Juraja opýtal aj na *Code Mode*. Je to experimentálna funkcia v Claude Code, ktorú si treba zapnúť. Claude v tomto režime dokáže napísať krátky JavaScript, ktorý zavolá viacero nástrojov v jednom kroku. Môže napríklad prehľadať repozitár, vyfiltrovať nálezy a do kontextu si vrátiť len tie riadky, ktoré potrebuje. Práve na takýchto medzivýsledkoch sa dajú ušetriť tokeny.
 
 Juraj v tom pri programovaní vidí potenciál. Pri úlohách mimo kódu by podľa neho mohol byť tento režim kontraproduktívny. O Code Mode som vedel už pred konferenciou, ale až jeho odpoveď ma inšpirovala vyskúšať si ho. Teraz ho testujem na vlastných úlohách.
 
@@ -70,7 +70,7 @@ Ondrej ukázal aj code review, ktoré dostalo dve hviezdičky z piatich. Lili op
 
 ### Aká bola včera hrubá marža?
 
-Podľa Ondrejovho [konferenčného profilu](https://www.codecon.sk/zilina/) pôsobí Muziker v 50 krajinách a prevádzkuje 45 domén. Kedysi si na otázky o predaji museli písať dlhé SQL dopyty ručne. Dnes sa môžu opýtať agenta, ktorý pristupuje k dátam v ClickHouse cez MCP.
+Podľa Ondrejovho konferenčného profilu pôsobí Muziker v 50 krajinách a prevádzkuje 45 domén. Kedysi si na otázky o predaji museli písať dlhé SQL dopyty ručne. Dnes sa môžu opýtať agenta, ktorý pristupuje k dátam v ClickHouse cez MCP.
 
 Ondrej to ukázal na zdanlivo jednoduchej otázke o včerajšej hrubej marži. Len v tabuľke predajov mali štyri stĺpce so slovom `margin` v názve. Ak agent vyberie nesprávny, dopyt bez chyby vráti číslo. Lenže vypočíta inú maržu, než na akú sa človek pýtal.
 
