@@ -6,7 +6,7 @@ This was my first time at [CodeCon in Žilina](https://www.codecon.sk/zilina/). 
 
 The first talk I went to wasn’t about code, though. [Martin Šustek](https://www.codecon.sk/en/zilina/?open=modal-people-martin-sustek-3#speakers) was going to talk about leading people, and I was a bit wary. I was already picturing a hyped-up coach trying to dig some enthusiasm out of me.
 
-## Martin Šustek – People Development, Leadership Training, Team Building
+## Martin Šustek – People development, leadership training, team building
 
 Martin surprised me with how human and humble he was when talking about leading a team. He reminded me that different things motivate people at work, and that there’s no point expecting perfection, either from myself or from my colleagues.
 
@@ -18,7 +18,7 @@ I also took a photo of the slide with three books I’d like to come back to: *E
 
 ![A slide with the covers of Extreme Ownership, Leadership Strategy and Tactics and About Face, with Martin Šustek below it.](./photos/sustek-books.jpg)
 
-## Peter Hraška – Three Prompts for Cinderella: And Who Will Review Her Code?
+## Peter Hraška – Three Prompts for Cinderella: And Who Checks Her Code?
 
 CodeCon had three stages and loads of partner stands. The New Synagogue, which housed two of them, is a beautiful building, although the Titans Stage was a bit noisy for my taste. That’s where [Peter Hraška](https://www.codecon.sk/en/zilina/?open=modal-people-peter-hraska#speakers) gave his *lightning talk*.
 
@@ -26,7 +26,7 @@ Even for a short talk, he put real care into the script and into how the present
 
 In between all the technical talks, a playful moment like that went down well. Thanks, Peter.
 
-## Angela Micheli – From Features to Value
+## Angela Micheli – From Features to Value: Why Customers Stay, Leave, or Grow - and What to Do About It
 
 [Angela](https://www.codecon.sk/en/zilina/?open=modal-people-angela-micheli#speakers) spoke in the café. It was a small space, and if you turned up late, it was hard to get in.
 
@@ -44,7 +44,7 @@ It was only at this talk that I found out *customer success* is a discipline of 
 
 For me, the fourth question goes hand in hand with *first value fast*. When I’m building a new feature, how soon can the customer use it to solve something they care about? The sooner I check that with them, the better idea I have of what’s worth working on next.
 
-## Juraj Onuška – Tokens Under Control
+## Juraj Onuška – Tokens under control – Optimizing token usage with headroom
 
 At the talk on saving tokens, what caught my attention most was a test where token usage **went up by 129%**. The task took 2.5 times longer, but the bill ended up **21% lower**. [Juraj](https://www.codecon.sk/en/zilina/?open=modal-people-juraj-onuska#speakers) had handed the reading of large files to a cheaper model. The main agent only got its answer.
 
@@ -58,7 +58,7 @@ Through Slido, I also asked Juraj about *Code Mode*. It’s an experimental feat
 
 Juraj sees potential in it for programming. For tasks outside code, he thinks this mode could be counterproductive. I knew about Code Mode before the conference, but it was his answer that made me want to try it. I’m now testing it on my own tasks.
 
-## Ondrej Proksa – Company Know-How as MCP
+## Ondrej Proksa – Company Know-How as MCP: The Context Engine Powering Code, Analysis, and Business Decisions at Muziker
 
 For [Ondrej Proksa](https://www.codecon.sk/en/zilina/?open=modal-people-ondrej-proksa-4#speakers)’s talk, I moved to the Siemens Healthineers Stage in the puppet theatre nearby. I really liked that space. Ondrej showed three ways Muziker uses AI: in development, when working with company data and when talking to customers.
 

@@ -26,7 +26,7 @@ Aj pri krátkej prednáške si dal záležať na scenári a na tom, ako bude pre
 
 Medzi odbornými prednáškami mi takáto hravá chvíľa dobre padla. Vďaka, Peter.
 
-## Angela Micheli – Od funkcií k hodnote
+## Angela Micheli – Od funkcií k hodnote: Prečo zákazníci zostávajú, odchádzajú alebo rastú - a čo s tým robiť
 
 [Angela](https://www.codecon.sk/zilina/?open=modal-people-angela-micheli#speakers) prednášala v kaviarni. Bol to malý priestor a keď človek prišiel neskôr, už sa ťažko dostával dnu.
 
@@ -44,7 +44,7 @@ Až na tejto prednáške som zistil, že *customer success* je samostatná disci
 
 So štvrtou otázkou sa mi spája *first value fast*. Keď vyvíjam novú funkciu, ako skoro s ňou zákazník dokáže vyriešiť niečo, na čom mu záleží? Čím skôr si to s ním overím, tým lepšiu predstavu mám o tom, čomu sa oplatí venovať ďalej.
 
-## Juraj Onuška – Tokeny pod kontrolou
+## Juraj Onuška – Tokeny pod kontrolou - Optimalizácia spotreby tokenov pomocou Headroom
 
 Na prednáške o šetrení tokenov ma najviac zaujal test, v ktorom ich spotreba **stúpla o 129 %**. Úloha trvala 2,5-krát dlhšie, no účet bol nakoniec **o 21 % nižší**. [Juraj](https://www.codecon.sk/zilina/?open=modal-people-juraj-onuska#speakers) totiž čítanie veľkých súborov zveril lacnejšiemu modelu. Hlavný agent od neho dostal už len odpoveď.
 
@@ -58,7 +58,7 @@ Cez Slido som sa Juraja opýtal aj na *Code Mode*. Je to experimentálna funkcia
 
 Juraj v tom pri programovaní vidí potenciál. Pri úlohách mimo kódu by podľa neho mohol byť tento režim kontraproduktívny. O Code Mode som vedel už pred konferenciou, ale až jeho odpoveď ma inšpirovala vyskúšať si ho. Teraz ho testujem na vlastných úlohách.
 
-## Ondrej Proksa – Firemné know-how ako MCP
+## Ondrej Proksa – Firemné know-how ako MCP: kontext engine, ktorý v Muzikeri pomáha pri kóde, analýze aj biznis rozhodnutiach
 
 Na prednášku [Ondreja Proksu](https://www.codecon.sk/zilina/?open=modal-people-ondrej-proksa-3#speakers) som sa presunul na Siemens Healthineers Stage do neďalekého bábkového divadla. Ten priestor sa mi veľmi páčil. Ondrej ukázal tri spôsoby, ako v Muzikeri používajú AI – pri vývoji, pri práci s firemnými dátami a pri komunikácii so zákazníkmi.
 
