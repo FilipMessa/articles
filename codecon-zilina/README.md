@@ -40,7 +40,7 @@ It was only at this talk that I found out *customer success* is a discipline of 
 4. How quickly does the customer feel the first benefit, and can they see it for themselves?
 5. How will I know it’s helping them? What can I measure?
 
-![A slide with the five questions Angela Micheli suggests asking about your own work.](./photos/micheli-five-questions.jpg)
+![Angela Micheli’s slide with the ten principles of customer success.](./photos/micheli-ten-principles.jpg)
 
 For me, the fourth question goes hand in hand with *first value fast*. When I’m building a new feature, how soon can the customer use it to solve something they care about? The sooner I check that with them, the better idea I have of what’s worth working on next.
 
