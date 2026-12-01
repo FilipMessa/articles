@@ -1111,3 +1111,22 @@ a {
   height: auto;
   margin-inline: auto;
 }
+
+/* Photos sit on the text column, never wider than it. */
+.prose img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+article:not(.shopping-list-article) .prose p:has(> img:only-child) {
+  margin: 44px 0;
+}
+article:not(.shopping-list-article) .prose p:has(> img:only-child) img {
+  width: 100%;
+}
+/* On phones a photo runs edge to edge. */
+@media (max-width: 760px) {
+  article:not(.shopping-list-article) .prose p:has(> img:only-child) {
+    margin: 32px calc(-1 * var(--margin));
+  }
+}
