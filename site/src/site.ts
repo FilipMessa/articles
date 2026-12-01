@@ -63,6 +63,13 @@ export const ui = {
 
 // Newest first. The repo carries no per-article dates, so these come from its first commit.
 const meta: Record<string, { date: string; description: Record<Lang, string> }> = {
+  "codecon-zilina": {
+    date: "2026-12-01",
+    description: {
+      en: "My first CodeCon in Žilina: what I took away from talks on leading people, tokens, company know-how in MCP and local models.",
+      sk: "Prvýkrát na CodeCone v Žiline: čo si odnášam z prednášok o vedení ľudí, tokenoch, firemnom know-how v MCP a lokálnych modeloch.",
+    },
+  },
   "shopping-list": {
     date: "2026-11-26",
     description: {
@@ -92,7 +99,7 @@ const meta: Record<string, { date: string; description: Record<Lang, string> }> 
     },
   },
 };
-const order = ["shopping-list", "how-i-think-about-good-code-architecture", "when-extracting-a-function-makes-sense", "claude-code-statusline"];
+const order = ["codecon-zilina", "shopping-list", "how-i-think-about-good-code-architecture", "when-extracting-a-function-makes-sense", "claude-code-statusline"];
 
 export type Article = {
   entry: CollectionEntry<"articles">;
