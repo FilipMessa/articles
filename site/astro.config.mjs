@@ -73,6 +73,23 @@ function rehypeStateDiagrams() {
   };
 }
 
+// External links in articles open in a new tab.
+function rehypeExternalLinks() {
+  return (tree) => {
+    const visit = (node) => {
+      if (node.type === "element" && node.tagName === "a") {
+        const href = String(node.properties?.href ?? "");
+        if (/^https?:\/\//.test(href) && !href.startsWith("https://filipmessa.github.io/")) {
+          node.properties.target = "_blank";
+          node.properties.rel = ["noopener", "noreferrer"];
+        }
+      }
+      (node.children ?? []).forEach(visit);
+    };
+    visit(tree);
+  };
+}
+
 // The article READMEs start with a link to the other language and an H1.
 // The site renders both itself, so they are dropped from the body.
 function remarkStripReadmeChrome() {
@@ -124,6 +141,7 @@ export default defineConfig({
         },
       ],
       rehypeWrapDiagrams,
+      rehypeExternalLinks,
     ],
     syntaxHighlight: { type: "shiki", excludeLangs: ["mermaid"] },
     shikiConfig: { themes: { light: codeThemeLight, dark: codeThemeDark }, defaultColor: false, wrap: false },
