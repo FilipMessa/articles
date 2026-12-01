@@ -40,7 +40,7 @@ Až na tejto prednáške som zistil, že *customer success* je samostatná disci
 4. Ako rýchlo zákazník pocíti prvý prínos a dokáže ho aj sám vidieť?
 5. Podľa čoho spoznám, že mu to pomáha? Čo viem zmerať?
 
-![Slajd Angely Micheli s desiatimi princípmi customer success.](./photos/micheli-ten-principles.jpg)
+![Angela Micheli na pódiu pod slajdom „5 principles: where AI can help“.](./photos/micheli-five-principles.jpg)
 
 So štvrtou otázkou sa mi spája *first value fast*. Keď vyvíjam novú funkciu, ako skoro s ňou zákazník dokáže vyriešiť niečo, na čom mu záleží? Čím skôr si to s ním overím, tým lepšiu predstavu mám o tom, čomu sa oplatí venovať ďalej.
 
