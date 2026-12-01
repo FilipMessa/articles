@@ -4,7 +4,7 @@ Na [CodeCon do Žiliny](https://www.codecon.sk/zilina/) som išiel prvýkrát. M
 
 ![Nová synagóga v Žiline s plagátom CodeConu pri vchode.](./photos/new-synagogue.jpg)
 
-Prvá prednáška, na ktorú som išiel, však nebola o kóde. Martin Šustek mal hovoriť o vedení ľudí a ja som mal trochu obavy. Už som si predstavoval naspeedovaného kouča, ktorý zo mňa bude dolovať nadšenie.
+Prvá prednáška, na ktorú som išiel, však nebola o kóde. [Martin Šustek](https://www.codecon.sk/zilina/?open=modal-people-martin-sustek-3#speakers) mal hovoriť o vedení ľudí a ja som mal trochu obavy. Už som si predstavoval naspeedovaného kouča, ktorý zo mňa bude dolovať nadšenie.
 
 ## Martin Šustek o vedení ľudí
 
@@ -20,7 +20,7 @@ Odfotil som si aj slajd s tromi knihami, ku ktorým by som sa rád vrátil – *
 
 ## Peter Hraška – Tri prompty pre Popolušku: a kto jej skontroluje kód?
 
-Na CodeCone boli tri pódiá a kopec partnerských stánkov. Nová synagóga, v ktorej boli dve z nich, je krásna budova, hoci na Titans Stage bolo na môj vkus trochu hlučno. Práve tam mal Peter Hraška svoj *lightning talk*.
+Na CodeCone boli tri pódiá a kopec partnerských stánkov. Nová synagóga, v ktorej boli dve z nich, je krásna budova, hoci na Titans Stage bolo na môj vkus trochu hlučno. Práve tam mal [Peter Hraška](https://www.codecon.sk/zilina/?open=modal-people-peter-hraska#speakers) svoj *lightning talk*.
 
 Aj pri krátkej prednáške si dal záležať na scenári a na tom, ako bude prezentácia vyzerať. Podal ju s humorom, zapájal publikum a na záver pre nás pripravil dokonca aj počítačovú hru. Už samotnou formou prednášky podľa mňa ukázal, že pri práci s AI nás často limituje vlastná predstavivosť.
 
@@ -28,7 +28,7 @@ Medzi odbornými prednáškami mi takáto hravá chvíľa dobre padla. Vďaka, P
 
 ## Angela Micheli – Od funkcií k hodnote
 
-Angela prednášala v kaviarni. Bol to malý priestor a keď človek prišiel neskôr, už sa ťažko dostával dnu.
+[Angela](https://www.codecon.sk/zilina/?open=modal-people-angela-micheli#speakers) prednášala v kaviarni. Bol to malý priestor a keď človek prišiel neskôr, už sa ťažko dostával dnu.
 
 Keď sa spýtala, komu vlastne svojím produktom vieme pomôcť, spomenul som si na jeden projekt. Rozhodli sme sa rozšíriť okruh zákazníkov a postupne sme sa snažili vyhovieť toľkým rôznym potrebám, až sme stratili zo zreteľa, čí problém vlastne riešime. Nakoniec sme sa dostali do slepej uličky.
 
@@ -46,7 +46,7 @@ So štvrtou otázkou sa mi spája *first value fast*. Keď vyvíjam novú funkci
 
 ## Juraj Onuška – Tokeny pod kontrolou
 
-Na prednáške o šetrení tokenov ma najviac zaujal test, v ktorom ich spotreba **stúpla o 129 %**. Úloha trvala 2,5-krát dlhšie, no účet bol nakoniec **o 21 % nižší**. Juraj totiž čítanie veľkých súborov zveril lacnejšiemu modelu. Hlavný agent od neho dostal už len odpoveď.
+Na prednáške o šetrení tokenov ma najviac zaujal test, v ktorom ich spotreba **stúpla o 129 %**. Úloha trvala 2,5-krát dlhšie, no účet bol nakoniec **o 21 % nižší**. [Juraj](https://www.codecon.sk/zilina/?open=modal-people-juraj-onuska#speakers) totiž čítanie veľkých súborov zveril lacnejšiemu modelu. Hlavný agent od neho dostal už len odpoveď.
 
 ![Juraj Onuška pri slajde, ktorý zhŕňa jeho verziu shuntu od Spotify: −21 % nákladov, +129 % tokenov, 2,5-krát dlhší čas.](./photos/onuska-results.jpg)
 
@@ -60,7 +60,7 @@ Juraj v tom pri programovaní vidí potenciál. Pri úlohách mimo kódu by pod�
 
 ## Ondrej Proksa – Firemné know-how ako MCP
 
-Na prednášku Ondreja Proksu som sa presunul na Siemens Healthineers Stage do neďalekého bábkového divadla. Ten priestor sa mi veľmi páčil. Ondrej ukázal tri spôsoby, ako v Muzikeri používajú AI – pri vývoji, pri práci s firemnými dátami a pri komunikácii so zákazníkmi.
+Na prednášku [Ondreja Proksu](https://www.codecon.sk/zilina/?open=modal-people-ondrej-proksa-3#speakers) som sa presunul na Siemens Healthineers Stage do neďalekého bábkového divadla. Ten priestor sa mi veľmi páčil. Ondrej ukázal tri spôsoby, ako v Muzikeri používajú AI – pri vývoji, pri práci s firemnými dátami a pri komunikácii so zákazníkmi.
 
 ### Od ticketu po pull request
 
@@ -88,7 +88,7 @@ Na Ondrejovej prednáške sa mi páčilo, že ukázal aj to, ako k týmto rieše
 
 ## Pavel „Michal“ Pavlásek o lokálnych jazykových modeloch
 
-Moje skúsenosti s lokálnymi modelmi sa zatiaľ zmestia do jednej vety. Na notebooku som si rozbehal Ollamu, vyskúšal si model a tam som skončil. Aj preto som ocenil, koľko práce si Michal dal s ich porovnaním.
+Moje skúsenosti s lokálnymi modelmi sa zatiaľ zmestia do jednej vety. Na notebooku som si rozbehal Ollamu, vyskúšal si model a tam som skončil. Aj preto som ocenil, koľko práce si [Michal](https://www.codecon.sk/zilina/?open=modal-people-pavel-michal-pavlasek#speakers) dal s ich porovnaním.
 
 Do testovania zahrnul 37 modelov a šesť zariadení, od Raspberry Pi po produkčný server. Súčasťou boli programátorské úlohy aj práca so slovenčinou. Vyše 1 300 odpovedí prešlo ručným hodnotením. Mňa potešila aj jedna drobnosť. Michal zobral názov súboru s modelom a rozobral ho po častiach. Napríklad `35B-A3B` znamená, že model má 35 miliárd parametrov a pri generovaní jedného tokenu využíva približne tri miliardy. Podobné označenia som pri sťahovaní modelov vídal, len som si doteraz nenašiel čas zistiť, čo znamenajú.
 

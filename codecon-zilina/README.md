@@ -4,7 +4,7 @@ This was my first time at [CodeCon in Žilina](https://www.codecon.sk/zilina/). 
 
 ![The New Synagogue in Žilina with a CodeCon banner by the entrance.](./photos/new-synagogue.jpg)
 
-The first talk I went to wasn’t about code, though. Martin Šustek was going to talk about leading people, and I was a bit wary. I was already picturing a hyped-up coach trying to dig some enthusiasm out of me.
+The first talk I went to wasn’t about code, though. [Martin Šustek](https://www.codecon.sk/en/zilina/?open=modal-people-martin-sustek-3#speakers) was going to talk about leading people, and I was a bit wary. I was already picturing a hyped-up coach trying to dig some enthusiasm out of me.
 
 ## Martin Šustek on leading people
 
@@ -20,7 +20,7 @@ I also took a photo of the slide with three books I’d like to come back to: *E
 
 ## Peter Hraška – Three Prompts for Cinderella: And Who Will Review Her Code?
 
-CodeCon had three stages and loads of partner stands. The New Synagogue, which housed two of them, is a beautiful building, although the Titans Stage was a bit noisy for my taste. That’s where Peter Hraška gave his *lightning talk*.
+CodeCon had three stages and loads of partner stands. The New Synagogue, which housed two of them, is a beautiful building, although the Titans Stage was a bit noisy for my taste. That’s where [Peter Hraška](https://www.codecon.sk/en/zilina/?open=modal-people-peter-hraska#speakers) gave his *lightning talk*.
 
 Even for a short talk, he put real care into the script and into how the presentation would look. He delivered it with humour, got the audience involved and at the end even had a computer game ready for us. To me, the format of the talk alone showed that when working with AI, we’re often held back by our own imagination.
 
@@ -28,7 +28,7 @@ In between all the technical talks, a playful moment like that went down well. T
 
 ## Angela Micheli – From Features to Value
 
-Angela spoke in the café. It was a small space, and if you turned up late, it was hard to get in.
+[Angela](https://www.codecon.sk/en/zilina/?open=modal-people-angela-micheli#speakers) spoke in the café. It was a small space, and if you turned up late, it was hard to get in.
 
 When she asked who we can actually help with our product, I thought of one project. We decided to widen our circle of customers and gradually tried to meet so many different needs that we lost sight of whose problem we were actually solving. In the end, we hit a dead end.
 
@@ -46,7 +46,7 @@ For me, the fourth question goes hand in hand with *first value fast*. When I’
 
 ## Juraj Onuška – Tokens Under Control
 
-At the talk on saving tokens, what caught my attention most was a test where token usage **went up by 129%**. The task took 2.5 times longer, but the bill ended up **21% lower**. Juraj had handed the reading of large files to a cheaper model. The main agent only got its answer.
+At the talk on saving tokens, what caught my attention most was a test where token usage **went up by 129%**. The task took 2.5 times longer, but the bill ended up **21% lower**. [Juraj](https://www.codecon.sk/en/zilina/?open=modal-people-juraj-onuska#speakers) had handed the reading of large files to a cheaper model. The main agent only got its answer.
 
 ![Juraj Onuška next to a slide summing up his version of Spotify’s shunt: −21% cost, +129% tokens, 2.5× time.](./photos/onuska-results.jpg)
 
@@ -60,7 +60,7 @@ Juraj sees potential in it for programming. For tasks outside code, he thinks th
 
 ## Ondrej Proksa – Company Know-How as MCP
 
-For Ondrej Proksa’s talk, I moved to the Siemens Healthineers Stage in the puppet theatre nearby. I really liked that space. Ondrej showed three ways Muziker uses AI: in development, when working with company data and when talking to customers.
+For [Ondrej Proksa](https://www.codecon.sk/en/zilina/?open=modal-people-ondrej-proksa-4#speakers)’s talk, I moved to the Siemens Healthineers Stage in the puppet theatre nearby. I really liked that space. Ondrej showed three ways Muziker uses AI: in development, when working with company data and when talking to customers.
 
 ### From ticket to pull request
 
@@ -88,7 +88,7 @@ What I liked about Ondrej’s talk was that he also showed how they gradually go
 
 ## Pavel “Michal” Pavlásek on local language models
 
-My experience with local models so far fits into one sentence. I got Ollama running on my laptop, tried out a model, and that’s where I stopped. That’s partly why I appreciated how much work Michal had put into comparing them.
+My experience with local models so far fits into one sentence. I got Ollama running on my laptop, tried out a model, and that’s where I stopped. That’s partly why I appreciated how much work [Michal](https://www.codecon.sk/en/zilina/?open=modal-people-pavel-michal-pavlasek#speakers) had put into comparing them.
 
 His testing covered 37 models and six devices, from a Raspberry Pi to a production server. It included programming tasks as well as working with Slovak. Over 1,300 answers were graded by hand. One small thing pleased me too. Michal took the file name of a model and broke it down piece by piece. `35B-A3B`, for example, means the model has 35 billion parameters and uses roughly three billion of them to generate each token. I’d seen labels like that when downloading models, I just hadn’t found the time to find out what they meant.
 
