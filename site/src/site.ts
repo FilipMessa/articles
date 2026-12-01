@@ -66,8 +66,8 @@ const meta: Record<string, { date: string; description: Record<Lang, string> }> 
   "codecon-zilina": {
     date: "2026-12-01",
     description: {
-      en: "My first CodeCon in Žilina: what I took away from talks on leading people, tokens, company know-how in MCP and local models.",
-      sk: "Prvýkrát na CodeCone v Žiline: čo si odnášam z prednášok o vedení ľudí, tokenoch, firemnom know-how v MCP a lokálnych modeloch.",
+      en: "My first CodeCon in Žilina, in November 2026: what I took away from talks on leading people, tokens, company know-how in MCP and local models.",
+      sk: "Prvýkrát na CodeCone v Žiline, v novembri 2026: čo si odnášam z prednášok o vedení ľudí, tokenoch, firemnom know-how v MCP a lokálnych modeloch.",
     },
   },
   "shopping-list": {

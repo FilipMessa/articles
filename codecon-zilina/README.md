@@ -1,6 +1,6 @@
-# My First CodeCon in Žilina
+# My First CodeCon in Žilina, 2026
 
-This was my first time at CodeCon in Žilina. It wasn’t far, entry was free, and I was curious. What I like about developer events is the moment when someone on stage starts talking about a problem I’m dealing with myself. Sometimes they’re a step ahead and I get an idea of what I could try. Other times they look at the same thing in a completely different way.
+This was my first time at [CodeCon in Žilina](https://www.codecon.sk/zilina/). It wasn’t far, entry was free, and I was curious. What I like about developer events is the moment when someone on stage starts talking about a problem I’m dealing with myself. Sometimes they’re a step ahead and I get an idea of what I could try. Other times they look at the same thing in a completely different way.
 
 ![The New Synagogue in Žilina with a CodeCon banner by the entrance.](./photos/new-synagogue.jpg)
 

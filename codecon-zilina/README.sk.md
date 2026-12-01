@@ -1,6 +1,6 @@
-# Prvýkrát na CodeCon v Žiline
+# Prvýkrát na CodeCon v Žiline 2026
 
-Na CodeCon do Žiliny som išiel prvýkrát. Mal som to blízko, vstup bol zadarmo a bol som zvedavý. Na vývojárskych akciách mám rád ten moment, keď niekto na pódiu začne hovoriť o probléme, ktorý práve riešim aj ja. Niekedy je o krok ďalej a mne napadne, čo by som mohol skúsiť. Inokedy sa na tú istú vec pozrie celkom inak.
+Na [CodeCon do Žiliny](https://www.codecon.sk/zilina/) som išiel prvýkrát. Mal som to blízko, vstup bol zadarmo a bol som zvedavý. Na vývojárskych akciách mám rád ten moment, keď niekto na pódiu začne hovoriť o probléme, ktorý práve riešim aj ja. Niekedy je o krok ďalej a mne napadne, čo by som mohol skúsiť. Inokedy sa na tú istú vec pozrie celkom inak.
 
 ![Nová synagóga v Žiline s plagátom CodeConu pri vchode.](./photos/new-synagogue.jpg)
 
