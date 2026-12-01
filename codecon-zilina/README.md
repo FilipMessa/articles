@@ -1,4 +1,4 @@
-# CodeCon Žilina 2026: My First Time
+# CodeCon Žilina 2026: My First CodeCon
 
 This was my first time at [CodeCon in Žilina](https://www.codecon.sk/zilina/). It wasn’t far, entry was free, and I was curious. What I like about developer events is the moment when someone on stage starts talking about a problem I’m dealing with myself. Sometimes they’re a step ahead and I get an idea of what I could try. Other times they look at the same thing in a completely different way.
 
@@ -6,7 +6,7 @@ This was my first time at [CodeCon in Žilina](https://www.codecon.sk/zilina/). 
 
 The first talk I went to wasn’t about code, though. [Martin Šustek](https://www.codecon.sk/en/zilina/?open=modal-people-martin-sustek-3#speakers) was going to talk about leading people, and I was a bit wary. I was already picturing a hyped-up coach trying to dig some enthusiasm out of me.
 
-## Martin Šustek on leading people
+## Martin Šustek – People Development, Leadership Training, Team Building
 
 Martin surprised me with how human and humble he was when talking about leading a team. He reminded me that different things motivate people at work, and that there’s no point expecting perfection, either from myself or from my colleagues.
 
@@ -86,7 +86,7 @@ One of the rules on a slide read “Nothing gets silently dropped.” If the sea
 
 What I liked about Ondrej’s talk was that he also showed how they gradually got to these solutions. And as he pointed out himself, this is how they do it at Muziker today. Tomorrow it may look different.
 
-## Pavel “Michal” Pavlásek on local language models
+## Pavel “Michal” Pavlásek – Using Local LLMs to Support Development and Customer Projects
 
 My experience with local models so far fits into one sentence. I got Ollama running on my laptop, tried out a model, and that’s where I stopped. That’s partly why I appreciated how much work [Michal](https://www.codecon.sk/en/zilina/?open=modal-people-pavel-michal-pavlasek#speakers) had put into comparing them.
 

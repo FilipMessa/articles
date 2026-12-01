@@ -6,7 +6,7 @@ Na [CodeCon do Žiliny](https://www.codecon.sk/zilina/) som išiel prvýkrát. M
 
 Prvá prednáška, na ktorú som išiel, však nebola o kóde. [Martin Šustek](https://www.codecon.sk/zilina/?open=modal-people-martin-sustek-3#speakers) mal hovoriť o vedení ľudí a ja som mal trochu obavy. Už som si predstavoval naspeedovaného kouča, ktorý zo mňa bude dolovať nadšenie.
 
-## Martin Šustek o vedení ľudí
+## Martin Šustek – Rozvoj ľudí, tréning lídrov, budovanie tímov
 
 Martin ma prekvapil tým, ako ľudsky a s akou pokorou o vedení tímu rozprával. Pripomenul mi, že ľudí pri práci motivujú rôzne veci a že ani od seba, ani od kolegov nemá zmysel čakať dokonalosť.
 
@@ -86,7 +86,7 @@ Jedno z pravidiel na slajde znelo „Nič sa potichu nezahodí“. Ak vyhľadáv
 
 Na Ondrejovej prednáške sa mi páčilo, že ukázal aj to, ako k týmto riešeniam postupne dospeli. A ako sám poznamenal, takto to v Muzikeri robia dnes. Zajtra to už môže vyzerať inak.
 
-## Pavel „Michal“ Pavlásek o lokálnych jazykových modeloch
+## Pavel „Michal“ Pavlásek – Využitie lokálnych LLM modelov pre podporu vývoja a projektov zákazníkov
 
 Moje skúsenosti s lokálnymi modelmi sa zatiaľ zmestia do jednej vety. Na notebooku som si rozbehal Ollamu, vyskúšal si model a tam som skončil. Aj preto som ocenil, koľko práce si [Michal](https://www.codecon.sk/zilina/?open=modal-people-pavel-michal-pavlasek#speakers) dal s ich porovnaním.
 
