@@ -48,6 +48,8 @@ So štvrtou otázkou sa mi spája *first value fast*. Keď vyvíjam novú funkci
 
 Na prednáške o šetrení tokenov ma najviac zaujal test, v ktorom ich spotreba **stúpla o 129 %**. Úloha trvala 2,5-krát dlhšie, no účet bol nakoniec **o 21 % nižší**. Juraj totiž čítanie veľkých súborov zveril lacnejšiemu modelu. Hlavný agent od neho dostal už len odpoveď.
 
+![Juraj Onuška pri slajde, ktorý zhŕňa jeho verziu shuntu od Spotify: −21 % nákladov, +129 % tokenov, 2,5-krát dlhší čas.](./photos/onuska-results.jpg)
+
 Páčilo sa mi, ako sa k tomuto riešeniu dopracoval. Porovnal úspory, ktoré uvádzajú autori rôznych nástrojov, s tým, čo namerali iní. Najviac mu sedel prístup, ktorý Spotify používa v plugine *shunt*. Juraj si postavil vlastnú verziu, ktorá sa zaobíde bez služby Portal. [Ako funguje shunt od Spotify](https://github.com/spotify/portal-ai-plugins/blob/main/plugins/shunt/README.md)
 
 Pri jeho výsledkoch mi napadla celkom praktická otázka. Pri ktorej úlohe mi stojí za to čakať dlhšie, ak za jej dokončenie zaplatím menej?

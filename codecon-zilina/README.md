@@ -48,6 +48,8 @@ For me, the fourth question goes hand in hand with *first value fast*. When I’
 
 At the talk on saving tokens, what caught my attention most was a test where token usage **went up by 129%**. The task took 2.5 times longer, but the bill ended up **21% lower**. Juraj had handed the reading of large files to a cheaper model. The main agent only got its answer.
 
+![Juraj Onuška next to a slide summing up his version of Spotify’s shunt: −21% cost, +129% tokens, 2.5× time.](./photos/onuska-results.jpg)
+
 I liked how he arrived at this solution. He compared the savings claimed by the authors of various tools with what others had measured. The approach that suited him best was the one Spotify uses in its *shunt* plugin. Juraj built his own version that works without the Portal service. [How Spotify’s shunt works](https://github.com/spotify/portal-ai-plugins/blob/main/plugins/shunt/README.md)
 
 His results left me with a pretty practical question. For which tasks is it worth waiting longer if I pay less to get them done?
